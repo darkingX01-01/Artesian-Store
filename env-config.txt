@@ -1,0 +1,45 @@
+# Copia este contenido en un archivo llamado .env.local en la raíz del proyecto
+
+# Configuración de la Base de Datos
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=artisan_store
+DB_PORT=3306
+
+# Configuración de JWT
+JWT_SECRET=tu_secreto_jwt_super_seguro_aqui_cambialo_en_produccion
+JWT_EXPIRES_IN=7d
+
+# Configuración del servidor
+NEXTAUTH_SECRET=tu_secreto_nextauth_super_seguro_aqui_cambialo_en_produccion
+NEXTAUTH_URL=http://localhost:3000
+
+# Configuración de la aplicación
+NEXT_PUBLIC_APP_NAME=Artesanía Store
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+
+# Configuración de email (opcional)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=tu_email@gmail.com
+SMTP_PASS=tu_contraseña_de_aplicacion
+SMTP_FROM=noreply@artesania.com
+
+# Configuración de PayPal
+PAYPAL_CLIENT_ID=AduL6wW-SDn3UL2iENOyMpk6DjElNEyA-Bbl2H-JoVtF16qfDScCWhyShJFLz6R9mPkHuGcHGv-X82-N
+PAYPAL_CLIENT_SECRET=ELJZip_rbsYHxg1kg_0hKx0y3xCWDQWV4gjIphv4SOeQPh4fbUgUZuJWjmt4_H5c-dYAhROwzd_Gn8EF
+NEXT_PUBLIC_PAYPAL_CLIENT_ID=AduL6wW-SDn3UL2iENOyMpk6DjElNEyA-Bbl2H-JoVtF16qfDScCWhyShJFLz6R9mPkHuGcHGv-X82-N
+PAYPAL_ENVIRONMENT=sandbox
+
+
+
+
+
+
+
+
+
+
+
+
